@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emergency Alert System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 400px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        h1 {
+            color: #ff4b2b;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: #ff416c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ff4b2b;
+        }
+
+        .footer {
+            margin-top: 15px;
+            font-size: 12px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🚨 Emergency Alert</h1>
+
+        <form action="/alert" method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="text" name="emergency" placeholder="Emergency Type (fire, accident...)" required>
+            <input type="text" name="lat" placeholder="Latitude" required>
+            <input type="text" name="lon" placeholder="Longitude" required>
+
+            <button type="submit">Send Alert 🚑</button>
+        </form>
+
+        <div class="footer">
+            Emergency Alert System © 2026
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alert Sent</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #00b09b, #96c93d);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+            width: 400px;
+        }
+
+        h1 {
+            color: #28a745;
+            font-size: 26px;
+        }
+
+        p {
+            margin: 15px 0;
+            font-size: 16px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            margin-top: 20px;
+            background: #28a745;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background: #218838;
+        }
+
+        .icon {
+            font-size: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="icon">✅</div>
+        <h1>Emergency Alert Sent!</h1>
+        <p>Thank you <strong>{{ name }}</strong></p>
+        <p>Your emergency has been successfully reported.</p>
+
+        <a href="/" class="btn">Send Another Alert</a>
+    </div>
+
+</body>
+</html>
